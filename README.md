@@ -1,5 +1,5 @@
 # apnacollege-demo
 This is my first git Repository.
 <br>
-Author - Tripura Kilaparthi
+Author - Tripura (Kilaparthi)
 
